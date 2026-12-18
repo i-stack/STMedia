@@ -15,7 +15,6 @@ let package = Package(
         ),
     ],
     dependencies: [
-        // 发布时改为远程仓库：
         // .package(url: "https://github.com/i-stack/STBaseProject.git", from: "1.6.0")
         .package(name: "STBaseProject", path: "../STBaseProject")
     ],
