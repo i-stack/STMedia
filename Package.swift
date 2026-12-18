@@ -30,6 +30,14 @@ let package = Package(
                 .process("PrivacyInfo.xcprivacy")
             ]
         ),
+        .testTarget(
+            name: "STMediaTests",
+            dependencies: [
+                "STMedia",
+                .product(name: "STBaseProject", package: "STBaseProject")
+            ],
+            path: "Tests/STMediaTests"
+        ),
     ],
     swiftLanguageVersions: [.v5]
 )
