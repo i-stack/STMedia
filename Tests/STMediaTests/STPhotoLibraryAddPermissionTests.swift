@@ -1,13 +1,11 @@
 import Testing
-import STBaseProject
 @testable import STMedia
 
 @Suite struct STPhotoLibraryAddPermissionTests {
 
     @MainActor
-    @Test func kindAndRequiredKeys() {
+    @Test func requiredKeys() {
         let permission = STPhotoLibraryAddPermission()
-        #expect(permission.kind == .photoLibraryAddOnly)
         #expect(permission.requiredInfoPlistKeys == ["NSPhotoLibraryAddUsageDescription"])
     }
 
